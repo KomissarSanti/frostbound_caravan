@@ -1,0 +1,23 @@
+# Godot
+.godot/
+*.translation
+
+# Imports
+.import/
+*.import
+
+# Exports
+builds/
+exports/
+*.apk
+*.aab
+
+# Android generated build template
+android/.build_version
+android/build/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
